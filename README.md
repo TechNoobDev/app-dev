@@ -1,85 +1,61 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <title>app-dev</title>
-</head>
-<body>
+# 📱 app-dev
 
-  <h1>📱 app-dev</h1>
-  <p><strong>My first repository</strong></p>
-  <p>Welcome to my first GitHub project! This is a practice space where I explore Markdown syntax and share a bit about my favorite series.</p>
+**My first repository**
 
-  <hr>
+Welcome to my first GitHub project! This is a practice space where I explore Markdown syntax and share a bit about my favorite series.
 
-  <h2>🎬 My Favorite Series: <em>Breaking Bad</em></h2>
-  <p><strong>Breaking Bad</strong> is a gripping drama series created by <em>Vince Gilligan</em>. It follows the transformation of Walter White, a high school chemistry teacher turned methamphetamine kingpin.</p>
+---
 
-  <hr>
+## 🎬 My Favorite Series: *Breaking Bad*
 
-  <h3>🔥 Why I Love It</h3>
-  <ul>
-    <li>Intense storytelling</li>
-    <li>Complex character development</li>
-    <li>Memorable quotes and scenes</li>
-    <li>Cinematic visuals</li>
-  </ul>
+**Breaking Bad** is a gripping drama series created by *Vince Gilligan*. It follows the transformation of Walter White, a high school chemistry teacher turned methamphetamine kingpin.
 
-  <hr>
+---
 
-  <h3>🧪 Main Characters</h3>
-  <table border="1">
-    <tr>
-      <th>Character</th>
-      <th>Role</th>
-      <th>Actor</th>
-    </tr>
-    <tr>
-      <td>Walter White</td>
-      <td>Chemistry teacher</td>
-      <td>Bryan Cranston</td>
-    </tr>
-    <tr>
-      <td>Jesse Pinkman</td>
-      <td>Former student</td>
-      <td>Aaron Paul</td>
-    </tr>
-    <tr>
-      <td>Saul Goodman</td>
-      <td>Shady lawyer</td>
-      <td>Bob Odenkirk</td>
-    </tr>
-  </table>
+### 🔥 Why I Love It
 
-  <hr>
+- Intense storytelling  
+- Complex character development  
+- Memorable quotes and scenes  
+- Cinematic visuals  
 
-  <h3>📌 Iconic Quote</h3>
-  <blockquote>"I am not in danger, Skyler. I am the danger."</blockquote>
+---
 
-  <hr>
+### 🧪 Main Characters
 
-  <h3>✅ Watchlist Tasks</h3>
-  <ul>
-    <li><input type="checkbox" checked> Watch all 5 seasons</li>
-    <li><input type="checkbox" checked> Explore fan theories</li>
-    <li><input type="checkbox"> Rewatch with commentary</li>
-    <li><input type="checkbox"> Try making blue rock candy (just for fun!)</li>
-  </ul>
+| Character       | Role               | Actor         |
+|----------------|--------------------|---------------|
+| Walter White   | Chemistry teacher  | Bryan Cranston|
+| Jesse Pinkman  | Former student     | Aaron Paul    |
+| Saul Goodman   | Shady lawyer       | Bob Odenkirk  |
 
-  <hr>
+---
 
-  <h3>💡 Fun Fact</h3>
-  <p>The blue meth in the show is actually blue-tinted sugar candy.</p>
+### 📌 Iconic Quote
 
-  <hr>
+> "I am not in danger, Skyler. I am the danger."
+---
+### ✅ Watchlist Tasks
 
-  <h3>🔗 Learn More</h3>
-  <p>Check out the <a href="https://www.imdb.com/title/tt0903747/">Breaking Bad IMDb page</a> for more details.</p>
+- [x] Watch all 5 seasons  
+- [x] Explore fan theories  
+- [ ] Rewatch with commentary  
+- [ ] Try making blue rock candy (just for fun!)  
 
-  <hr>
+---
 
-  <p>Here's a sentence with a footnote. Walter White’s alias is “Heisenberg.”<sup>1</sup></p>
-  <p><sup>1</sup> Named after physicist Werner Heisenberg, referencing the uncertainty principle.</p>
+### 💡 Fun Fact
 
-</body>
-</html>
+The blue meth in the show is actually blue-tinted sugar candy.
+
+---
+
+### 🔗 Learn More
+
+Check out the [Breaking Bad IMDb page](https://www.imdb.com/title/tt0903747/) for more details.
+
+---
+
+Here's a sentence with a footnote. Walter White’s alias is “Heisenberg.”[^1]
+
+[^1]: Named after physicist Werner Heisenberg, referencing the uncertainty principle.
